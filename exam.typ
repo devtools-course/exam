@@ -102,6 +102,12 @@ Q#counter(heading).display() #it.body
 #import "utils.typ": utils_qs
 #reg_topic("Linux. Utils", utils_qs)
 
+#import "cpp.typ": cpp_qs
+#reg_topic("C/C++ build", cpp_qs)
+
+#import "java.typ": java_qs
+#reg_topic("Java build", java_qs)
+
 #import "docker.typ": docker_qs
 #reg_topic("Docker", docker_qs)
 
