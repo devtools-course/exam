@@ -105,8 +105,14 @@ Q#counter(heading).display() #it.body
 #import "cpp.typ": cpp_qs
 #reg_topic("C/C++ build", cpp_qs)
 
+#import "make.typ": make_qs
+#reg_topic("Make", make_qs)
+
 #import "java.typ": java_qs
 #reg_topic("Java build", java_qs)
+
+#import "jpms.typ": jpms_qs
+#reg_topic("JPMS", jpms_qs)
 
 #import "docker.typ": docker_qs
 #reg_topic("Docker", docker_qs)
