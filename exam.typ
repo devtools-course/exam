@@ -117,6 +117,9 @@ Q#counter(heading).display() #it.body
 #import "docker.typ": docker_qs
 #reg_topic("Docker", docker_qs)
 
+#import "ci.typ": ci_qs
+#reg_topic("CI", ci_qs)
+
 #import "misc.typ": misc_qs
 #reg_topic("Miscellaneous", misc_qs)
 

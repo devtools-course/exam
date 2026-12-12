@@ -24,4 +24,28 @@
 , [
   Вы получили объект типа `qwe`, который имеет поле `t` равное строке `tt`, поле `ui` равное `5`, поле `asd` равное `10.01`, поле `fg` с истинным значением и поле `ops` содержащее массив элентов типа `op` (имеют только строковое поле `nm`): `op{nm="1"}`, `op{nm="2"}`. Сериализуйте объект в формате TOML.
 ]
+, [
+  Как объявить заголовок $n$-го уровня, ссылку в markdown? asciidoc? 
+]
+, [
+  Как объявить секцию кода, секцию $"LaTeX"$ кода в markdown? asciidoc? 
+]
+, [
+  Как сделать текст курсивом, жирным в markdown? asciidoc?
+]
+, [
+  Переведите на русский следующие выражения: `command not found`, `permission denied`, `invalid ownership`, `fatal: ambiguous argument`, `No space left on device`, `killed`, `stopped`, `aborted`, `terminated`, `This job is stuck because you don't have any active runners` .
+]
+, [
+  Переведите на русский следующие выражения: `unexpected EOF while looking for matching`, `refusing to merge unrelated histories`, `dubious ownership in repository`, `Temporary failure in name resolution`, `Could not establish a connection to the server`, `port is already allocated`, `Start request repeated too quickly`, `malformed`.
+]
+, [
+  Расшифруйте и переведите на русский следующие сокращения: `env`, `dest`, `rc`, `UID`, `PID`, `fg`, `ref`.
+]
+, [
+  Расшифруйте и переведите на русский следующие сокращения: `misc`, `tmp`, `opt`, `FHS`, `GID`, `bg`, `PWD`.
+]
+, [
+  Чем отличаются лицензии GPLv3, MIT и Apache 2.0? Какую лицензию вы бы выбрали для своего проекта и почему?
+]
 )
