@@ -114,6 +114,9 @@ Q#counter(heading).display() #it.body
 #import "jpms.typ": jpms_qs
 #reg_topic("JPMS", jpms_qs)
 
+#import "maven.typ": mvn_qs
+#reg_topic("Maven", mvn_qs)
+
 #import "docker.typ": docker_qs
 #reg_topic("Docker", docker_qs)
 
