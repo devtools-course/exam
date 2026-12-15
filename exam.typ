@@ -114,6 +114,9 @@ Q#counter(heading).display() #it.body
 #import "jpms.typ": jpms_qs
 #reg_topic("JPMS", jpms_qs)
 
+#import "cmake.typ": cmake_qs
+#reg_topic("CMake", cmake_qs)
+
 #import "maven.typ": mvn_qs
 #reg_topic("Maven", mvn_qs)
 
